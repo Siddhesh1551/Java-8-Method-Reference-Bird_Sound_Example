@@ -8,7 +8,7 @@ public class Voice {
 	public Voice(String sound) {
 		System.out.println("Constructor Sound: " + sound);
 	}
-	public void myVoice(String myVoice) {
-		System.out.println("My Voice: " + myVoice);
+	public void myVoice(String message) {
+		System.out.println("My Voice: " + message);
 	}
 }
